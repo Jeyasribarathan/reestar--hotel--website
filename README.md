@@ -26,4 +26,4 @@ This website is designed to represent a hotel’s online presence with a home pa
 To view the project on your local machine:
 
 1. Clone the repository:
-   ```bash
+   ```bash https://jeyasribarathan.github.io/reestar--hotel--website/
